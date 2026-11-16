@@ -286,6 +286,10 @@ chmod +x <project-root>/.claude/update-project-skills.sh
 
 ## Step 5 — Clean Up Test Artifacts
 
+**Always, for every install:** before finishing, delete every temporary file this install created
+and tell the user what you deleted: temp clones or downloads used only for the security scan, scan
+reports, unzipped archives, and backup copies of settings files (once the change is verified).
+
 If skill-creator was used to build or test this skill, delete all temporary artifacts before finishing:
 
 ```bash
